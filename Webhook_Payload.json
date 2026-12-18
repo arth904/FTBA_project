@@ -1,0 +1,235 @@
+{
+  "run_id": "AUM-20261216-1834-17a7a",
+  "run_timestamp_utc": "2026-12-16T18:34:38+00:00",
+  "run_type": "LIVE",
+  "project": "AI-Driven Mutual Fund AUM Forecasting and Distribution Strategy",
+  "series_name": "India mutual fund industry month-end AUM",
+  "unit_note": "lakh crore unless a field name says _cr (Rs crore); 1 lakh crore = 100,000 crore",
+  "data_source": "Official AMFI monthly reports",
+  "source_url": "https://www.amfiindia.com/research-information/amfi-monthly",
+  "historical_observations": 104,
+  "last_actual_month": "2026-11",
+  "horizon_months": 6,
+  "selected_model": "Holt-Winters",
+  "model_accuracy": {
+    "evaluation": "rolling-origin: 24 origins x 6-month horizon",
+    "rolling_mape_pct": 3.8695,
+    "rolling_mae_cr": 283816.4429,
+    "rolling_rmse_cr": 353686.4262,
+    "beats_naive": true,
+    "skill_vs_naive_pct": 24.6151,
+    "holdout_12m_mape_pct": 4.2442,
+    "error_by_horizon_pct": {
+      "h1": 3.2813,
+      "h2": 3.9791,
+      "h3": 4.7012,
+      "h4": 5.2388,
+      "h5": 5.7623,
+      "h6": 5.6387
+    }
+  },
+  "model_comparison": [
+    {
+      "Model": "Holt-Winters",
+      "Rolling_MAPE_Pct": 3.8695,
+      "Rolling_RMSE": 353686.4262,
+      "Holdout_MAPE_Pct": 4.2442,
+      "Failed_fits": 0
+    },
+    {
+      "Model": "Drift",
+      "Rolling_MAPE_Pct": 4.1117,
+      "Rolling_RMSE": 394886.1985,
+      "Holdout_MAPE_Pct": 7.1891,
+      "Failed_fits": 0
+    },
+    {
+      "Model": "Holt",
+      "Rolling_MAPE_Pct": 4.3438,
+      "Rolling_RMSE": 401788.2836,
+      "Holdout_MAPE_Pct": 4.4444,
+      "Failed_fits": 0
+    },
+    {
+      "Model": "SARIMA",
+      "Rolling_MAPE_Pct": 4.8863,
+      "Rolling_RMSE": 441681.408,
+      "Holdout_MAPE_Pct": null,
+      "Failed_fits": 12
+    },
+    {
+      "Model": "Naive",
+      "Rolling_MAPE_Pct": 4.9391,
+      "Rolling_RMSE": 484924.451,
+      "Holdout_MAPE_Pct": 3.6253,
+      "Failed_fits": 0
+    },
+    {
+      "Model": "Moving Average",
+      "Rolling_MAPE_Pct": 5.9926,
+      "Rolling_RMSE": 536289.5511,
+      "Holdout_MAPE_Pct": 5.5205,
+      "Failed_fits": 0
+    }
+  ],
+  "indicators": {
+    "last_actual_month": "2026-11",
+    "last_actual_aum_lakh_crore": 88.89,
+    "forecast_end_month": "2027-05",
+    "forecast_end_aum_lakh_crore": 90.48,
+    "forecast_total_change_pct": 1.79,
+    "forecast_avg_monthly_growth_pct": 0.295,
+    "hist_avg_monthly_growth_12m_pct": 0.798,
+    "hist_avg_monthly_growth_36m_pct": 1.665,
+    "growth_gap_pp": -0.502,
+    "slowdown_ratio": 0.37,
+    "same_window_last_year_change_pct": 0.96,
+    "forecast_vs_last_year_window_pp": 0.82,
+    "downside_95_total_change_pct": -9.09,
+    "upside_95_total_change_pct": 13.96,
+    "months_forecast_negative_mom": 3,
+    "latest_mom_pct": 6.6,
+    "latest_yoy_pct": 10.01,
+    "mom_volatility_12m_pct": 5.31
+  },
+  "forecasts": [
+    {
+      "forecast_month": "2026-12",
+      "forecast_aum_lakh_crore": 87.8839,
+      "lower_80_lakh_crore": 84.2647,
+      "upper_80_lakh_crore": 91.6585,
+      "lower_95_lakh_crore": 82.4097,
+      "upper_95_lakh_crore": 93.7217,
+      "forecast_mom_pct": -1.13
+    },
+    {
+      "forecast_month": "2027-01",
+      "forecast_aum_lakh_crore": 88.7373,
+      "lower_80_lakh_crore": 84.3255,
+      "upper_80_lakh_crore": 93.3799,
+      "lower_95_lakh_crore": 82.0796,
+      "upper_95_lakh_crore": 95.9349,
+      "forecast_mom_pct": 0.971
+    },
+    {
+      "forecast_month": "2027-02",
+      "forecast_aum_lakh_crore": 88.3427,
+      "lower_80_lakh_crore": 83.1771,
+      "upper_80_lakh_crore": 93.829,
+      "lower_95_lakh_crore": 80.5662,
+      "upper_95_lakh_crore": 96.8697,
+      "forecast_mom_pct": -0.4447
+    },
+    {
+      "forecast_month": "2027-03",
+      "forecast_aum_lakh_crore": 84.8708,
+      "lower_80_lakh_crore": 79.3596,
+      "upper_80_lakh_crore": 90.7646,
+      "lower_95_lakh_crore": 76.5887,
+      "upper_95_lakh_crore": 94.0484,
+      "forecast_mom_pct": -3.93
+    },
+    {
+      "forecast_month": "2027-04",
+      "forecast_aum_lakh_crore": 89.4962,
+      "lower_80_lakh_crore": 83.125,
+      "upper_80_lakh_crore": 96.3557,
+      "lower_95_lakh_crore": 79.9382,
+      "upper_95_lakh_crore": 100.197,
+      "forecast_mom_pct": 5.45
+    },
+    {
+      "forecast_month": "2027-05",
+      "forecast_aum_lakh_crore": 90.4751,
+      "lower_80_lakh_crore": 84.0343,
+      "upper_80_lakh_crore": 97.4097,
+      "lower_95_lakh_crore": 80.8126,
+      "upper_95_lakh_crore": 101.293,
+      "forecast_mom_pct": 1.0938
+    }
+  ],
+  "financial_context": {
+    "latest_actual_aum_cr": 8888835.3165,
+    "latest_gross_inflow_cr": 1517047.8759,
+    "latest_redemptions_cr": 1521226.5919,
+    "latest_net_flow_cr": -4178.7159,
+    "latest_redemption_ratio_pct": 100.2755,
+    "latest_aum_yoy_pct": 10.0053,
+    "three_month_net_flows_cr": 36274.7035,
+    "latest_folios": 289598432,
+    "latest_number_of_schemes": 2028
+  },
+  "asset_class_context": {
+    "latest_month": "2026-11",
+    "net_flow_latest_month_cr": {
+      "debt": -28667.2,
+      "equity": 6929.3,
+      "hybrid": 2783.4
+    },
+    "net_flow_last_3m_cr": {
+      "debt": -98385.1,
+      "equity": 78229.4,
+      "hybrid": 5840.8
+    },
+    "share_of_industry_aum_pct": {
+      "debt": 21.0,
+      "equity": 46.1,
+      "hybrid": 13.7
+    }
+  },
+  "equity_category_context": [
+    {
+      "category": "Flexi Cap Fund",
+      "aum_cr": 659069.18,
+      "net_flow_cr": 3122.01
+    },
+    {
+      "category": "Mid Cap Fund",
+      "aum_cr": 553045.23,
+      "net_flow_cr": 3800.97
+    },
+    {
+      "category": "Small Cap Fund",
+      "aum_cr": 476963.63,
+      "net_flow_cr": 5258.29
+    },
+    {
+      "category": "Large Cap Fund",
+      "aum_cr": 439498.49,
+      "net_flow_cr": -3520.84
+    },
+    {
+      "category": "Thematic Fund",
+      "aum_cr": 423053.12,
+      "net_flow_cr": -2244.9
+    },
+    {
+      "category": "Large & Mid Cap Fund",
+      "aum_cr": 393836.31,
+      "net_flow_cr": 1263.97
+    },
+    {
+      "category": "Multi Cap Fund",
+      "aum_cr": 269679.87,
+      "net_flow_cr": 1718.64
+    },
+    {
+      "category": "ELSS- Tax Saver Fund",
+      "aum_cr": 253587.29,
+      "net_flow_cr": -1283.38
+    },
+    {
+      "category": "Focused Fund",
+      "aum_cr": 200224.7,
+      "net_flow_cr": 363.09
+    },
+    {
+      "category": "Sectoral Fund",
+      "aum_cr": 162280.1,
+      "net_flow_cr": -414.6
+    }
+  ],
+  "forecast_summary_text": "Selected model Holt-Winters (rolling MAPE 3.87%). Last actual Nov-2026: Rs 88.89 lakh crore. Forecast for May-2027: Rs 90.48 lakh crore (+1.79% over 6 months; 95% range -9.1% to +14.0%). Forecast average monthly growth 0.29% vs 0.80% over the last 12 months.",
+  "human_approval_required": true,
+  "disclaimer": "Industry-level statistical forecast for business planning only. Not investment advice. Historical patterns do not guarantee future results."
+}
